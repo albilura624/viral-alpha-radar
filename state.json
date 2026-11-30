@@ -1,13 +1,7 @@
 {
   "offset": 770053501,
   "alerts": {},
-  "last_scan": "29.11.2026 23:46 Uhr (Schweiz)",
-  "top": [
-    {
-      "name": "Anthropic",
-      "score": 67,
-      "url": "https://dexscreener.com/bsc/0x5afb6e189a268c6adfc9da13ca13e3ba91171a31"
-    }
-  ],
-  "last_saved_at": 1795992389.164763
+  "last_scan": "30.11.2026 04:53 Uhr (Schweiz)",
+  "top": [],
+  "last_saved_at": 1796010791.015568
 }
