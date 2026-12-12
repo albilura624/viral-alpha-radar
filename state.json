@@ -1,13 +1,18 @@
 {
   "offset": 770053501,
   "alerts": {},
-  "last_scan": "11.12.2026 12:35 Uhr (Schweiz)",
+  "last_scan": "12.12.2026 05:30 Uhr (Schweiz)",
   "top": [
     {
       "name": "Remember Punch",
-      "score": 86,
+      "score": 78,
       "url": "https://dexscreener.com/solana/digumc14glt7egv9tg37qrb4aggpoytummqd1znk3pem"
+    },
+    {
+      "name": "Fiona the Hippo",
+      "score": 73,
+      "url": "https://dexscreener.com/solana/djbltx1hrgzzrjgj7cwtx6sn3d7tbliytkgwombuwtvb"
     }
   ],
-  "last_saved_at": 1796988940.370093
+  "last_saved_at": 1797049841.816582
 }
