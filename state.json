@@ -1,7 +1,7 @@
 {
   "offset": 770053501,
   "alerts": {},
-  "last_scan": "21.12.2026 22:48 Uhr (Schweiz)",
+  "last_scan": "22.12.2026 03:58 Uhr (Schweiz)",
   "top": [
     {
       "name": "SpaceX",
@@ -9,5 +9,5 @@
       "url": "https://dexscreener.com/base/0x0a857f61551649fdc4a3aa054dd74c9717492be8"
     }
   ],
-  "last_saved_at": 1797889700.80875
+  "last_saved_at": 1797908279.905812
 }
