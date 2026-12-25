@@ -1,18 +1,7 @@
 {
   "offset": 770053501,
   "alerts": {},
-  "last_scan": "25.12.2026 16:39 Uhr (Schweiz)",
-  "top": [
-    {
-      "name": "SpaceX",
-      "score": 79,
-      "url": "https://dexscreener.com/base/0xa4af9e33ddd934c2d53b9582466444e2a6fdf43e"
-    },
-    {
-      "name": "Anthropic",
-      "score": 70,
-      "url": "https://dexscreener.com/bsc/0x5afb6e189a268c6adfc9da13ca13e3ba91171a31"
-    }
-  ],
-  "last_saved_at": 1798213167.716358
+  "last_scan": "25.12.2026 21:54 Uhr (Schweiz)",
+  "top": [],
+  "last_saved_at": 1798232074.569833
 }
